@@ -1,8 +1,8 @@
 {
-"fetched": "2026-11-27T03:20:06+00:00",
+"fetched": "2026-11-28T03:19:08+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 624,
+"count": 625,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -231,6 +231,17 @@
 "store": "https://www.xbox.com/en-GB/games/store/p/9N5JRWWGMS1R",
 "genres": [
 "Action & adventure"
+]
+},
+{
+"id": "9NFZHXPSB473",
+"title": "Arkheron (Game Preview)",
+"publisher": "Bonfire Studios",
+"boxart": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
+"hero": "https://store-images.s-microsoft.com/image/apps.21168.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.167be877-9fc9-4eb7-abcc-67321ee8731c",
+"store": "https://www.xbox.com/en-GB/games/store/p/9NFZHXPSB473",
+"genres": [
+"Multi-player Online Battle Arena"
 ]
 },
 {
