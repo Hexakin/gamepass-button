@@ -1,8 +1,8 @@
 {
-"fetched": "2026-11-30T03:23:07+00:00",
+"fetched": "2026-12-01T03:28:25+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 625,
+"count": 626,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -856,8 +856,8 @@
 "id": "9NQVHHW88XW9",
 "title": "Bluey's Happy Snaps",
 "publisher": "Gameloft",
-"boxart": "https://store-images.s-microsoft.com/image/apps.35599.13762188493241252.c9eed3d4-2711-40bb-b507-e4c31d9fe3e1.010ff7ff-e206-4830-ad42-9734bafe87c8",
-"hero": "https://store-images.s-microsoft.com/image/apps.25283.13762188493241252.0fb7ba87-c49d-48e5-bdb5-12d03cf75a3c.678e1b44-4387-4869-8372-b86d084d05f9",
+"boxart": "https://store-images.s-microsoft.com/image/apps.60290.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.f90ded1a-4c5b-4954-9426-20117717fc70",
+"hero": "https://store-images.s-microsoft.com/image/apps.56626.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.9d6bb163-ea6c-40e1-b766-89c9151b749d",
 "store": "https://www.xbox.com/en-GB/games/store/p/9NQVHHW88XW9",
 "genres": [
 "Action & adventure",
@@ -6256,6 +6256,18 @@
 ]
 },
 {
+"id": "9NR13RF1V2WV",
+"title": "The Outlast Trials",
+"publisher": "Red Barrels - Montreal",
+"boxart": "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+"hero": "https://store-images.s-microsoft.com/image/apps.34155.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.12cd3da4-8928-4173-ac7d-38b01160ac41",
+"store": "https://www.xbox.com/en-GB/games/store/p/9NR13RF1V2WV",
+"genres": [
+"Action & adventure",
+"Other"
+]
+},
+{
 "id": "9N072VV7MFK7",
 "title": "The Planet Crafter",
 "publisher": "Miju Games",
@@ -7261,8 +7273,8 @@
 "id": "9N11JM7F5CXK",
 "title": "World of Tanks: HEAT",
 "publisher": "Wargaming.net",
-"boxart": "https://store-images.s-microsoft.com/image/apps.28387.13914660851585642.a21c2c87-a21a-4263-9436-669b54cfa894.7bd00d59-6fb9-4b0a-b3d2-eed534f2e0c1",
-"hero": "https://store-images.s-microsoft.com/image/apps.15966.13914660851585642.410fbb84-b7a6-486d-bf6f-12ec7c6616cd.47365447-ef67-40f6-af23-87c39ff9031b",
+"boxart": "https://store-images.s-microsoft.com/image/apps.1633.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.345778d3-efb1-4381-bed7-e88d3ce0df31",
+"hero": "https://store-images.s-microsoft.com/image/apps.20587.13914660851585642.898954d6-4ab6-4225-84bd-f41a1b0995dd.14f3ddd2-5d18-49e8-8bdc-ed01b1c7c4b9",
 "store": "https://www.xbox.com/en-GB/games/store/p/9N11JM7F5CXK",
 "genres": [
 "Action & adventure",
