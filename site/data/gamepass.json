@@ -1,8 +1,8 @@
 {
-"fetched": "2026-12-01T03:28:25+00:00",
+"fetched": "2026-12-02T03:26:45+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 626,
+"count": 619,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -139,17 +139,6 @@
 "store": "https://www.xbox.com/en-GB/games/store/p/BSNZHRCKC13J",
 "genres": [
 "Action & adventure"
-]
-},
-{
-"id": "9MX7DMHK13SC",
-"title": "Aliens: Dark Descent",
-"publisher": "Focus Entertainment",
-"boxart": "https://store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
-"hero": "https://store-images.s-microsoft.com/image/apps.37081.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.2891184a-7e25-4946-ad9a-004537f8d7c1",
-"store": "https://www.xbox.com/en-GB/games/store/p/9MX7DMHK13SC",
-"genres": [
-"Strategy"
 ]
 },
 {
@@ -503,19 +492,6 @@
 "genres": [
 "Action & adventure",
 "Shooter"
-]
-},
-{
-"id": "9NKFS43DLFFL",
-"title": "Banishers: Ghosts of New Eden",
-"publisher": "Focus Entertainment",
-"boxart": "https://store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745",
-"hero": "https://store-images.s-microsoft.com/image/apps.30245.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.6df523d3-4efb-4bf1-9ba4-befd15baff92",
-"store": "https://www.xbox.com/en-GB/games/store/p/9NKFS43DLFFL",
-"genres": [
-"Action & adventure",
-"Role playing",
-"Other"
 ]
 },
 {
@@ -1879,19 +1855,6 @@
 ]
 },
 {
-"id": "9NFQ1XMXDLN6",
-"title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
-"publisher": "Outright Games Ltd.",
-"boxart": "https://store-images.s-microsoft.com/image/apps.45016.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.3428b717-e279-4ae0-9def-5996aadb743e",
-"hero": "https://store-images.s-microsoft.com/image/apps.48699.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.67279a81-ae29-4ef3-915a-2c61fc3fd688",
-"store": "https://www.xbox.com/en-GB/games/store/p/9NFQ1XMXDLN6",
-"genres": [
-"Family & kids",
-"Action & adventure",
-"Platformer"
-]
-},
-{
 "id": "9MSVVM5NS9L6",
 "title": "DREDGE",
 "publisher": "Team17",
@@ -1920,8 +1883,8 @@
 "id": "9PJ6FV3130QZ",
 "title": "Dune: Awakening",
 "publisher": "Funcom",
-"boxart": "https://store-images.s-microsoft.com/image/apps.58998.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.fcbce16e-22b4-4a1a-ae75-75fa207548b5",
-"hero": "https://store-images.s-microsoft.com/image/apps.55432.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.f8cbde99-ce2b-4a5f-bf63-5779de668107",
+"boxart": "https://store-images.s-microsoft.com/image/apps.61886.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.4d5cbac8-25cf-471b-9802-ecc35a98e5eb",
+"hero": "https://store-images.s-microsoft.com/image/apps.45206.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.2de9dfe6-61c6-4173-aa49-55eb849803ad",
 "store": "https://www.xbox.com/en-GB/games/store/p/9PJ6FV3130QZ",
 "genres": [
 "Action & adventure",
@@ -2262,8 +2225,8 @@
 "id": "BS6WJ2L56B10",
 "title": "Fallout 76",
 "publisher": "Bethesda Softworks",
-"boxart": "https://store-images.s-microsoft.com/image/apps.32675.70143269474194625.b0e8b744-cb24-48cd-9498-108cc064643f.8f726167-1f33-4d48-910a-2b00822b4ecc",
-"hero": "https://store-images.s-microsoft.com/image/apps.42534.70143269474194625.b0e8b744-cb24-48cd-9498-108cc064643f.b481472f-b6b6-45e4-9b5d-c7c81aba695c",
+"boxart": "https://store-images.s-microsoft.com/image/apps.61680.70143269474194625.12854ae2-50de-4f3b-b004-b2d7fe840724.0cf73e38-e9f5-443f-b114-6cf9e514e4fe",
+"hero": "https://store-images.s-microsoft.com/image/apps.44744.70143269474194625.12854ae2-50de-4f3b-b004-b2d7fe840724.3397b833-320b-4270-a380-79219190c0ba",
 "store": "https://www.xbox.com/en-GB/games/store/p/BS6WJ2L56B10",
 "genres": [
 "Role playing"
@@ -2808,18 +2771,6 @@
 ]
 },
 {
-"id": "C20WW4W29FQ1",
-"title": "Generation Zero®",
-"publisher": "Avalanche Studios",
-"boxart": "https://store-images.s-microsoft.com/image/apps.25529.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.10fd03c8-edbd-4389-964b-9b0a287945cc",
-"hero": "https://store-images.s-microsoft.com/image/apps.18399.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.d4c19546-885f-4094-9e7b-35453dc31596",
-"store": "https://www.xbox.com/en-GB/games/store/p/C20WW4W29FQ1",
-"genres": [
-"Action & adventure",
-"Shooter"
-]
-},
-{
 "id": "9PHK9D8CLQCG",
 "title": "Genesis Noir",
 "publisher": "Fellow Traveller",
@@ -3097,6 +3048,17 @@
 "boxart": "https://store-images.s-microsoft.com/image/apps.395.64123032034140827.c6168420-6a8f-4a04-b63b-69f7e2a6f5d8.8e16477c-538b-4b1c-914a-bbca892ea709",
 "hero": "https://store-images.s-microsoft.com/image/apps.38186.64123032034140827.c6168420-6a8f-4a04-b63b-69f7e2a6f5d8.ebe01a13-c6bd-4596-b02a-c2f676e139ba",
 "store": "https://www.xbox.com/en-GB/games/store/p/BZ910SG8ML8X",
+"genres": [
+"Action & adventure"
+]
+},
+{
+"id": "9NMBDPRKK1XF",
+"title": "Hela: of Mice & Magic",
+"publisher": "Knights Peak",
+"boxart": "https://store-images.s-microsoft.com/image/apps.37680.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.3be8773f-10df-4d40-a088-e321a9b99f87",
+"hero": "https://store-images.s-microsoft.com/image/apps.58119.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.b44a651e-a39f-4412-aea4-742fee2f2264",
+"store": "https://www.xbox.com/en-GB/games/store/p/9NMBDPRKK1XF",
 "genres": [
 "Action & adventure"
 ]
@@ -3506,17 +3468,6 @@
 "Action & adventure",
 "Role playing",
 "Other"
-]
-},
-{
-"id": "9MXHL3TT792F",
-"title": "KILL IT WITH FIRE! 2",
-"publisher": "tinyBuild",
-"boxart": "https://store-images.s-microsoft.com/image/apps.30617.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.5183b21d-d24d-4cbe-9aa6-4c16e0033151",
-"hero": "https://store-images.s-microsoft.com/image/apps.41825.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.a965deca-1172-4bb0-8704-730bdf29a09a",
-"store": "https://www.xbox.com/en-GB/games/store/p/9MXHL3TT792F",
-"genres": [
-"Action & adventure"
 ]
 },
 {
@@ -4161,18 +4112,6 @@
 "store": "https://www.xbox.com/en-GB/games/store/p/9MVNCSJ14754",
 "genres": [
 "Action & adventure"
-]
-},
-{
-"id": "9P88K6NQW12H",
-"title": "Moving Out 2",
-"publisher": "Team17",
-"boxart": "https://store-images.s-microsoft.com/image/apps.52583.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.e83589b5-de0e-470f-80a6-21ea4709fe39",
-"hero": "https://store-images.s-microsoft.com/image/apps.10050.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.b7fa8580-c451-49b3-bb65-f485d4d8e309",
-"store": "https://www.xbox.com/en-GB/games/store/p/9P88K6NQW12H",
-"genres": [
-"Family & kids",
-"Strategy"
 ]
 },
 {
@@ -5445,8 +5384,8 @@
 "id": "9NV8W1KJSQLL",
 "title": "SMITE 2 (Game Preview)",
 "publisher": "Hi-Rez Studios",
-"boxart": "https://store-images.s-microsoft.com/image/apps.62277.14402893629943553.6e6c7d04-2186-4859-a2b8-45f1f1799a2e.8d2666eb-bd71-4d2b-be65-e0c1ace35c98",
-"hero": "https://store-images.s-microsoft.com/image/apps.3808.14402893629943553.6e6c7d04-2186-4859-a2b8-45f1f1799a2e.663d6615-15c4-4bba-8b0e-d8916d1e9165",
+"boxart": "https://store-images.s-microsoft.com/image/apps.966.14402893629943553.e9132a0c-f925-4165-99e5-45bb886763c2.742424a3-a953-4fda-90de-5989f30a3518",
+"hero": "https://store-images.s-microsoft.com/image/apps.51182.14402893629943553.e9132a0c-f925-4165-99e5-45bb886763c2.d040df44-b04a-4f17-8eb3-c0335a014b83",
 "store": "https://www.xbox.com/en-GB/games/store/p/9NV8W1KJSQLL",
 "genres": [
 "Multi-player Online Battle Arena"
@@ -5580,18 +5519,6 @@
 "genres": [
 "Action & adventure",
 "Role playing"
-]
-},
-{
-"id": "9MT19Q3CRMQZ",
-"title": "Star Trucker",
-"publisher": "Raw Fury",
-"boxart": "https://store-images.s-microsoft.com/image/apps.44532.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.7556908b-9456-422f-8836-10c24c5e5e2d",
-"hero": "https://store-images.s-microsoft.com/image/apps.41920.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.b8e20177-867b-4e6f-8eb0-5c6ed474cf75",
-"store": "https://www.xbox.com/en-GB/games/store/p/9MT19Q3CRMQZ",
-"genres": [
-"Simulation",
-"Racing & flying"
 ]
 },
 {
@@ -5776,7 +5703,7 @@
 {
 "id": "9PJPCB188SVG",
 "title": "Subnautica 2 (Game Preview)",
-"publisher": "Unknown Worlds Entertainment, Inc.",
+"publisher": "Unknown Worlds Entertainment, Inc. & KRAFTON, Inc.",
 "boxart": "https://store-images.s-microsoft.com/image/apps.10817.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.8942c710-7732-4c0c-b401-d76a9d802364",
 "hero": "https://store-images.s-microsoft.com/image/apps.37224.14278055120361213.fcd10334-8789-40e3-9440-1aed2fc95eaf.93b72a52-70ce-4b63-82fa-df9a4dbfdd96",
 "store": "https://www.xbox.com/en-GB/games/store/p/9PJPCB188SVG",
@@ -6582,20 +6509,6 @@
 ]
 },
 {
-"id": "9NZG72SH3H4W",
-"title": "Totally Reliable Delivery Service",
-"publisher": "Infogrames, Atari",
-"boxart": "https://store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
-"hero": "https://store-images.s-microsoft.com/image/apps.56378.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.74cc5596-f1c5-4d33-8819-fc4fe7907982",
-"store": "https://www.xbox.com/en-GB/games/store/p/9NZG72SH3H4W",
-"genres": [
-"Action & adventure",
-"Other",
-"Family & kids",
-"Simulation"
-]
-},
-{
 "id": "9P7TLX79S7N7",
 "title": "Towerborne",
 "publisher": "Xbox Game Studios ",
@@ -7261,8 +7174,8 @@
 "id": "C57L9GR0HHB7",
 "title": "World of Tanks Modern Armor",
 "publisher": "Wargaming.net",
-"boxart": "https://store-images.s-microsoft.com/image/apps.56441.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.e30bf06c-1657-4b9c-8c20-f83420c09d4e",
-"hero": "https://store-images.s-microsoft.com/image/apps.8100.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.ae7b70f6-96c5-4f6d-9047-dda63a791596",
+"boxart": "https://store-images.s-microsoft.com/image/apps.19735.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.9a8ceeb2-ca49-478e-9a71-7328f22933a5",
+"hero": "https://store-images.s-microsoft.com/image/apps.35509.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.04aa0aba-98b8-4c97-93ee-0161981105ad",
 "store": "https://www.xbox.com/en-GB/games/store/p/C57L9GR0HHB7",
 "genres": [
 "Action & adventure",
@@ -7349,8 +7262,8 @@
 "id": "9N4X0WFZ2STM",
 "title": "Zenless Zone Zero",
 "publisher": "COGNOSPHERE PTE. LTD.",
-"boxart": "https://store-images.s-microsoft.com/image/apps.62467.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.14b194b5-8632-4c40-bcf7-7082df3db95d",
-"hero": "https://store-images.s-microsoft.com/image/apps.2092.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.78fe22d3-9d41-497f-b248-ae00b62ffbc2",
+"boxart": "https://store-images.s-microsoft.com/image/apps.23769.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.fb2839db-7448-4e09-9b0a-e71a2b055607",
+"hero": "https://store-images.s-microsoft.com/image/apps.19766.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.774d9146-4bfc-4371-a274-c6f1ec9a58d7",
 "store": "https://www.xbox.com/en-GB/games/store/p/9N4X0WFZ2STM",
 "genres": [
 "Action & adventure"
