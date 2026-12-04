@@ -1,8 +1,8 @@
 {
-"fetched": "2026-12-03T03:27:20+00:00",
+"fetched": "2026-12-04T03:20:46+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 619,
+"count": 621,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -196,6 +196,18 @@
 "genres": [
 "Action & adventure",
 "Platformer"
+]
+},
+{
+"id": "9NDF1F263RZ4",
+"title": "ARC Raiders",
+"publisher": "Embark Studios",
+"boxart": "https://store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
+"hero": "https://store-images.s-microsoft.com/image/apps.27334.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.830ae30a-ed62-4ff4-ab66-5ede4fdbc50c",
+"store": "https://www.xbox.com/en-GB/games/store/p/9NDF1F263RZ4",
+"genres": [
+"Action & adventure",
+"Shooter"
 ]
 },
 {
@@ -2619,6 +2631,18 @@
 "store": "https://www.xbox.com/en-GB/games/store/p/9MW715J1P29D",
 "genres": [
 "Shooter"
+]
+},
+{
+"id": "9NL8MF491NRZ",
+"title": "FreeStyle Football 2",
+"publisher": "JOYCITY Corp.",
+"boxart": "https://store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
+"hero": "https://store-images.s-microsoft.com/image/apps.8290.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.dd93d157-8915-4baf-a2d3-e51ddd0eb706",
+"store": "https://www.xbox.com/en-GB/games/store/p/9NL8MF491NRZ",
+"genres": [
+"Sports",
+"Action & adventure"
 ]
 },
 {
