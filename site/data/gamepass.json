@@ -1,8 +1,8 @@
 {
-"fetched": "2026-12-04T03:20:46+00:00",
+"fetched": "2026-12-05T03:19:13+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 621,
+"count": 622,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -25,6 +25,17 @@
 "genres": [
 "Simulation",
 "Family & kids"
+]
+},
+{
+"id": "9NB9DVK9HXVF",
+"title": "A Game About Digging A Hole™ Together",
+"publisher": "rokaplay",
+"boxart": "https://store-images.s-microsoft.com/image/apps.60211.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.3b09a287-df84-43ca-864e-d2a8b71a1d8c",
+"hero": "https://store-images.s-microsoft.com/image/apps.26204.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.cc7d17d3-d746-48b1-b3c8-44c9292411de",
+"store": "https://www.xbox.com/en-GB/games/store/p/9NB9DVK9HXVF",
+"genres": [
+"Simulation"
 ]
 },
 {
@@ -2634,15 +2645,14 @@
 ]
 },
 {
-"id": "9NL8MF491NRZ",
-"title": "FreeStyle Football 2",
+"id": "9N40V65R2R3R",
+"title": "FreeStyle Football 2 - Standard Edition",
 "publisher": "JOYCITY Corp.",
-"boxart": "https://store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
-"hero": "https://store-images.s-microsoft.com/image/apps.8290.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.dd93d157-8915-4baf-a2d3-e51ddd0eb706",
-"store": "https://www.xbox.com/en-GB/games/store/p/9NL8MF491NRZ",
+"boxart": "https://store-images.s-microsoft.com/image/apps.64518.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c475188c-c6bc-49a8-8bcf-7806a42c6a05",
+"hero": "https://store-images.s-microsoft.com/image/apps.8290.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.66426b86-5311-4fc0-ab08-96d8dfed4d7b",
+"store": "https://www.xbox.com/en-GB/games/store/p/9N40V65R2R3R",
 "genres": [
-"Sports",
-"Action & adventure"
+"Sports"
 ]
 },
 {
