@@ -1,8 +1,8 @@
 {
-"fetched": "2026-12-07T03:22:34+00:00",
+"fetched": "2026-12-08T03:20:19+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 622,
+"count": 624,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -6157,6 +6157,18 @@
 ]
 },
 {
+"id": "9NH5JM5SM6Z9",
+"title": "The Grinch 2: Saving Christmas",
+"publisher": "Outright Games Ltd.",
+"boxart": "https://store-images.s-microsoft.com/image/apps.22253.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.05cc4db7-12fc-4bf7-989e-af73ad330b91",
+"hero": "https://store-images.s-microsoft.com/image/apps.62271.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.e014cacf-3062-43a7-8f0b-baa4b6e46919",
+"store": "https://www.xbox.com/en-GB/games/store/p/9NH5JM5SM6Z9",
+"genres": [
+"Platformer",
+"Family & kids"
+]
+},
+{
 "id": "9P008L2LS87F",
 "title": "The Gunk",
 "publisher": "Thunderful",
@@ -6237,6 +6249,20 @@
 "store": "https://www.xbox.com/en-GB/games/store/p/9N072VV7MFK7",
 "genres": [
 "Action & adventure"
+]
+},
+{
+"id": "9MVJTC8JZ348",
+"title": "The Precinct",
+"publisher": "Kwalee",
+"boxart": "https://store-images.s-microsoft.com/image/apps.39581.13862545416472195.f9ea3a7d-9298-4be1-a93a-ff6bb4f323f3.92ae24fd-d51f-4006-8fc5-014b53253345",
+"hero": "https://store-images.s-microsoft.com/image/apps.37000.13862545416472195.4adc64e0-2523-4d52-9d32-2d7cbfa7de25.fe9f7b9e-e8c5-4ea4-b985-a27df70259e8",
+"store": "https://www.xbox.com/en-GB/games/store/p/9MVJTC8JZ348",
+"genres": [
+"Action & adventure",
+"Simulation",
+"Racing & flying",
+"Other"
 ]
 },
 {
@@ -7232,8 +7258,8 @@
 "id": "C1ZT6N30L1WH",
 "title": "World of Warships: Legends",
 "publisher": "Wargaming.net",
-"boxart": "https://store-images.s-microsoft.com/image/apps.58624.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.ebfac970-41f8-4252-a1ae-17d5e1993994",
-"hero": "https://store-images.s-microsoft.com/image/apps.20840.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.c9aad403-0d6e-4bd1-830e-b8c5141d55d5",
+"boxart": "https://store-images.s-microsoft.com/image/apps.41247.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.2ae53890-4caa-4e11-865b-b317ed40f6d4",
+"hero": "https://store-images.s-microsoft.com/image/apps.8200.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.13a768fd-4bd5-4f8c-9016-4315fc546c6e",
 "store": "https://www.xbox.com/en-GB/games/store/p/C1ZT6N30L1WH",
 "genres": [
 "Action & adventure",
