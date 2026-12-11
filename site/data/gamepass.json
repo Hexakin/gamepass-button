@@ -1,8 +1,8 @@
 {
-"fetched": "2026-12-10T03:25:15+00:00",
+"fetched": "2026-12-11T03:24:39+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 625,
+"count": 628,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -213,8 +213,8 @@
 "id": "9NDF1F263RZ4",
 "title": "ARC Raiders",
 "publisher": "Embark Studios",
-"boxart": "https://store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
-"hero": "https://store-images.s-microsoft.com/image/apps.27334.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.830ae30a-ed62-4ff4-ab66-5ede4fdbc50c",
+"boxart": "https://store-images.s-microsoft.com/image/apps.40178.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.cd23d778-5a71-4b01-aabc-291325fd514d",
+"hero": "https://store-images.s-microsoft.com/image/apps.43564.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.75d72fc9-112c-4792-9667-baf6cb208d8d",
 "store": "https://www.xbox.com/en-GB/games/store/p/9NDF1F263RZ4",
 "genres": [
 "Action & adventure",
@@ -735,6 +735,39 @@
 "genres": [
 "Action & adventure",
 "Family & kids"
+]
+},
+{
+"id": "BP8T903FZL2X",
+"title": "BioShock 2: Legacy Edition",
+"publisher": "2K",
+"boxart": "https://store-images.s-microsoft.com/image/apps.6142.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.e413d8b5-c95c-4c3a-9272-c59b61e788be",
+"hero": "https://store-images.s-microsoft.com/image/apps.52747.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.4ded54b3-144a-4f3d-8118-1c0bac126f43",
+"store": "https://www.xbox.com/en-GB/games/store/p/BP8T903FZL2X",
+"genres": [
+"Shooter"
+]
+},
+{
+"id": "BTC8BR7V276X",
+"title": "BioShock Infinite: Legacy Edition",
+"publisher": "2K",
+"boxart": "https://store-images.s-microsoft.com/image/apps.36555.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.84757452-014f-4196-a702-6f49a8e7975d",
+"hero": "https://store-images.s-microsoft.com/image/apps.20110.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.2fc1a4d2-ad35-4163-8a6e-351bd1e1e3fd",
+"store": "https://www.xbox.com/en-GB/games/store/p/BTC8BR7V276X",
+"genres": [
+"Shooter"
+]
+},
+{
+"id": "BNCBCS5RJWH7",
+"title": "BioShock: Legacy Edition",
+"publisher": "2K",
+"boxart": "https://store-images.s-microsoft.com/image/apps.57022.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.03aeab90-713c-4cdb-9afe-dc853742e849",
+"hero": "https://store-images.s-microsoft.com/image/apps.12812.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.806ddcad-7f29-4fc5-a9af-629bd4d5166b",
+"store": "https://www.xbox.com/en-GB/games/store/p/BNCBCS5RJWH7",
+"genres": [
+"Shooter"
 ]
 },
 {
