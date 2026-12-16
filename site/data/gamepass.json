@@ -1,8 +1,8 @@
 {
-"fetched": "2026-12-15T03:24:38+00:00",
+"fetched": "2026-12-16T03:18:05+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 628,
+"count": 629,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -1787,6 +1787,18 @@
 ]
 },
 {
+"id": "9MWQ4NQ5WX37",
+"title": "Doki Doki Literature Club Plus!",
+"publisher": "Serenity Forge",
+"boxart": "https://store-images.s-microsoft.com/image/apps.12718.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.1ae6041b-7258-4b4c-89e5-66fc134224d7",
+"hero": "https://store-images.s-microsoft.com/image/apps.63633.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.f48a4745-8823-4c79-a728-37dcfea3209d",
+"store": "https://www.xbox.com/en-GB/games/store/p/9MWQ4NQ5WX37",
+"genres": [
+"Other",
+"Word"
+]
+},
+{
 "id": "9P8XKV2D5DZ5",
 "title": "Dome Keeper",
 "publisher": "Raw Fury",
@@ -3300,8 +3312,8 @@
 "id": "BSMZH25V6V46",
 "title": "Human Fall Flat",
 "publisher": "Curve Games",
-"boxart": "https://store-images.s-microsoft.com/image/apps.2822.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.1998db0c-f1a8-4bf7-852a-3b7f9af9c076",
-"hero": "https://store-images.s-microsoft.com/image/apps.47833.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.c358f2f1-4d39-470f-8f92-7dc6fd8d2757",
+"boxart": "https://store-images.s-microsoft.com/image/apps.23779.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.c169b125-5226-4258-b048-aa35f27e4f37",
+"hero": "https://store-images.s-microsoft.com/image/apps.37047.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.b63a33ca-ab03-4ed0-a3d8-c2c37d98a1b5",
 "store": "https://www.xbox.com/en-GB/games/store/p/BSMZH25V6V46",
 "genres": [
 "Action & adventure",
