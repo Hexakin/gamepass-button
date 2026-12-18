@@ -1,8 +1,8 @@
 {
-"fetched": "2026-12-17T03:17:24+00:00",
+"fetched": "2026-12-18T03:18:49+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 630,
+"count": 631,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -2615,8 +2615,8 @@
 "id": "BT5P2X999VH2",
 "title": "Fortnite",
 "publisher": "Epic Games Inc.",
-"boxart": "https://store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae",
-"hero": "https://store-images.s-microsoft.com/image/apps.1768.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.c5a144b8-7286-470a-b936-0b14601e85b6",
+"boxart": "https://store-images.s-microsoft.com/image/apps.64230.70702278257994163.d090ab68-ae28-4297-8757-a73a0626a1c2.492e58e0-d00f-4db8-9172-edd7823b5742",
+"hero": "https://store-images.s-microsoft.com/image/apps.32313.70702278257994163.d090ab68-ae28-4297-8757-a73a0626a1c2.c3569b5c-e9d9-4761-9e69-ff8c71e9c975",
 "store": "https://www.xbox.com/en-GB/games/store/p/BT5P2X999VH2",
 "genres": [
 "Action & adventure",
@@ -2676,8 +2676,8 @@
 "id": "9N40V65R2R3R",
 "title": "FreeStyle Football 2 - Standard Edition",
 "publisher": "JOYCITY Corp.",
-"boxart": "https://store-images.s-microsoft.com/image/apps.64518.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c475188c-c6bc-49a8-8bcf-7806a42c6a05",
-"hero": "https://store-images.s-microsoft.com/image/apps.8290.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.66426b86-5311-4fc0-ab08-96d8dfed4d7b",
+"boxart": "https://store-images.s-microsoft.com/image/apps.28623.13997035844336362.b022fe76-c2a7-4e0c-b911-dc2780996a00.9108a349-89bd-44c0-966b-ea945a53f586",
+"hero": "https://store-images.s-microsoft.com/image/apps.33402.13997035844336362.b022fe76-c2a7-4e0c-b911-dc2780996a00.fe3e88ef-d179-4ca3-94fd-4e54e7bea4b2",
 "store": "https://www.xbox.com/en-GB/games/store/p/9N40V65R2R3R",
 "genres": [
 "Sports"
@@ -5684,6 +5684,17 @@
 "boxart": "https://store-images.s-microsoft.com/image/apps.35187.13567343664224659.1eb6fdf9-8a0b-4344-a135-ab17dfa3c609.c83b6d6a-56c3-4c3f-8b31-456cfb21c3b7",
 "hero": "https://store-images.s-microsoft.com/image/apps.52870.13567343664224659.1eb6fdf9-8a0b-4344-a135-ab17dfa3c609.20ed1644-2c01-4d5a-b636-3d54ac941a1f",
 "store": "https://www.xbox.com/en-GB/games/store/p/9NCJSXWZTP88",
+"genres": [
+"Role playing"
+]
+},
+{
+"id": "9N77PDNB7CWZ",
+"title": "Starfield: Shattered Space",
+"publisher": "Bethesda Softworks",
+"boxart": "https://store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb",
+"hero": "https://store-images.s-microsoft.com/image/apps.2362.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.85fa53b6-25f9-4520-837d-82d24d3d3519",
+"store": "https://www.xbox.com/en-GB/games/store/p/9N77PDNB7CWZ",
 "genres": [
 "Role playing"
 ]
