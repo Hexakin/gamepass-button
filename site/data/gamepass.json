@@ -1,8 +1,8 @@
 {
-"fetched": "2027-01-01T03:20:24+00:00",
+"fetched": "2027-01-02T03:17:40+00:00",
 "market": "GB",
 "list": "All Console Games",
-"count": 631,
+"count": 623,
 "games": [
 {
 "id": "9P8LR42PTRGJ",
@@ -231,17 +231,6 @@
 "store": "https://www.xbox.com/en-GB/games/store/p/9N5JRWWGMS1R",
 "genres": [
 "Action & adventure"
-]
-},
-{
-"id": "9NFZHXPSB473",
-"title": "Arkheron (Game Preview)",
-"publisher": "Bonfire Studios",
-"boxart": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
-"hero": "https://store-images.s-microsoft.com/image/apps.21168.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.167be877-9fc9-4eb7-abcc-67321ee8731c",
-"store": "https://www.xbox.com/en-GB/games/store/p/9NFZHXPSB473",
-"genres": [
-"Multi-player Online Battle Arena"
 ]
 },
 {
@@ -905,18 +894,6 @@
 "genres": [
 "Family & kids",
 "Fighting",
-"Platformer"
-]
-},
-{
-"id": "9PPR10S4JNLV",
-"title": "Brews & Bastards",
-"publisher": "Mune Studio Limited",
-"boxart": "https://store-images.s-microsoft.com/image/apps.14613.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.26399773-5c9d-4d31-8da9-d108685b8918",
-"hero": "https://store-images.s-microsoft.com/image/apps.47194.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.dbc9d068-64da-4cd7-9b8d-9c8148387380",
-"store": "https://www.xbox.com/en-GB/games/store/p/9PPR10S4JNLV",
-"genres": [
-"Action & adventure",
 "Platformer"
 ]
 },
@@ -2466,17 +2443,6 @@
 ]
 },
 {
-"id": "9P20JCF7BV93",
-"title": "FINAL FANTASY",
-"publisher": "SQUARE ENIX",
-"boxart": "https://store-images.s-microsoft.com/image/apps.23611.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.cbf04c64-743e-4e15-b8da-11792dce36b6",
-"hero": "https://store-images.s-microsoft.com/image/apps.8396.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.76a01602-8b6e-4e1d-8cee-b0e4e6e1a90f",
-"store": "https://www.xbox.com/en-GB/games/store/p/9P20JCF7BV93",
-"genres": [
-"Role playing"
-]
-},
-{
 "id": "9P8S1MN4066K",
 "title": "FINAL FANTASY II",
 "publisher": "SQUARE ENIX",
@@ -3281,17 +3247,6 @@
 ]
 },
 {
-"id": "9NBFGKQLMV33",
-"title": "House Flipper",
-"publisher": "Frozen District",
-"boxart": "https://store-images.s-microsoft.com/image/apps.37810.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.10ce0025-264d-4dfc-bf77-75601b68ec7e",
-"hero": "https://store-images.s-microsoft.com/image/apps.24765.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.794e8686-f38a-4418-9fa5-d9047bf4d77b",
-"store": "https://www.xbox.com/en-GB/games/store/p/9NBFGKQLMV33",
-"genres": [
-"Simulation"
-]
-},
-{
 "id": "BSMZH25V6V46",
 "title": "Human Fall Flat",
 "publisher": "Curve Games",
@@ -3612,19 +3567,6 @@
 "Action & adventure",
 "Simulation",
 "Strategy"
-]
-},
-{
-"id": "9P2S2QVRB97N",
-"title": "Legend of Mana",
-"publisher": "SQUARE ENIX",
-"boxart": "https://store-images.s-microsoft.com/image/apps.48887.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.a687bfc3-c900-4f53-8b7f-d6db8207d4e3",
-"hero": "https://store-images.s-microsoft.com/image/apps.7653.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.3e0cd699-9bc4-45d1-a038-7341b45f13d4",
-"store": "https://www.xbox.com/en-GB/games/store/p/9P2S2QVRB97N",
-"genres": [
-"Role playing",
-"Action & adventure",
-"Classics"
 ]
 },
 {
@@ -4367,18 +4309,6 @@
 "store": "https://www.xbox.com/en-GB/games/store/p/9P7SL78VHVMF",
 "genres": [
 "Role playing"
-]
-},
-{
-"id": "9PN0LC4CNLPT",
-"title": "Nickelodeon All-Star Brawl 2",
-"publisher": "GameMill Entertainment",
-"boxart": "https://store-images.s-microsoft.com/image/apps.31475.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.7e8f6172-8fe3-4dca-9c2e-ccd81356e743",
-"hero": "https://store-images.s-microsoft.com/image/apps.52456.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.f7f30f7f-97c6-439e-a18c-723b752b8966",
-"store": "https://www.xbox.com/en-GB/games/store/p/9PN0LC4CNLPT",
-"genres": [
-"Fighting",
-"Multi-player Online Battle Arena"
 ]
 },
 {
@@ -6687,18 +6617,6 @@
 ]
 },
 {
-"id": "9NHMR19TS1M0",
-"title": "TRIALS of MANA",
-"publisher": "SQUARE ENIX",
-"boxart": "https://store-images.s-microsoft.com/image/apps.21389.13622716626834505.51a4c546-2c71-4cf1-810d-52c49148a319.07dde7e0-8844-465f-97dc-aae2a3c5e235",
-"hero": "https://store-images.s-microsoft.com/image/apps.52805.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.4548be89-3b23-4c46-a777-43a8baa7006a",
-"store": "https://www.xbox.com/en-GB/games/store/p/9NHMR19TS1M0",
-"genres": [
-"Action & adventure",
-"Role playing"
-]
-},
-{
 "id": "BPPR6D5C2GLF",
 "title": "Trials of the Blood Dragon",
 "publisher": "Ubisoft Entertainment",
@@ -6904,17 +6822,6 @@
 "store": "https://www.xbox.com/en-GB/games/store/p/9NSM674QVLBS",
 "genres": [
 "Fighting"
-]
-},
-{
-"id": "9NJ5WV40PD08",
-"title": "Visions of Mana",
-"publisher": "SQUARE ENIX",
-"boxart": "https://store-images.s-microsoft.com/image/apps.38758.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.f2f0d7e2-8d7d-4aeb-8582-e16db8121630",
-"hero": "https://store-images.s-microsoft.com/image/apps.24377.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.05e76e41-4927-4fe6-9f35-36390deb1d38",
-"store": "https://www.xbox.com/en-GB/games/store/p/9NJ5WV40PD08",
-"genres": [
-"Role playing"
 ]
 },
 {
